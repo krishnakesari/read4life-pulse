@@ -1,6 +1,6 @@
 {
-  "date": "2026-11-20",
-  "generated_at": "2026-11-20T17:49:05+00:00",
+  "date": "2026-11-21",
+  "generated_at": "2026-11-21T16:47:22+00:00",
   "signals": [
     {
       "tag": "november",
@@ -10,43 +10,43 @@
     },
     {
       "tag": "space",
-      "line": "A rocket launches today: Long March 8A carrying SatNet LEO Group 30.",
+      "line": "A rocket launches today: Falcon 9 Block 5 carrying USSF-317.",
       "source": "launchlibrary",
       "weight": 3
     },
     {
       "tag": "launch",
-      "line": "A rocket launches today: Long March 8A carrying SatNet LEO Group 30.",
+      "line": "A rocket launches today: Falcon 9 Block 5 carrying USSF-317.",
       "source": "launchlibrary",
       "weight": 3
     },
     {
-      "tag": "explorers",
-      "line": "Today is the anniversary of Garnier Expedition (1873).",
+      "tag": "law",
+      "line": "Today is the anniversary of Constitution of the United States (1789).",
       "source": "wikimedia",
       "weight": 2
     },
     {
-      "tag": "discovery",
-      "line": "Today is the anniversary of Garnier Expedition (1873).",
+      "tag": "democracy",
+      "line": "Today is the anniversary of Constitution of the United States (1789).",
       "source": "wikimedia",
       "weight": 2
     },
     {
-      "tag": "revolution",
-      "line": "Today is the anniversary of Mexican Revolution (1910).",
+      "tag": "relativity",
+      "line": "Today is the anniversary of Albert Einstein (1905).",
       "source": "wikimedia",
       "weight": 2
     },
     {
-      "tag": "poetry",
-      "line": "Thomas Chatterton was born on this day in 1752.",
+      "tag": "physics",
+      "line": "Today is the anniversary of Albert Einstein (1905).",
       "source": "wikimedia",
       "weight": 2
     },
     {
-      "tag": "fire",
-      "line": "Johann Nicolaus von Dreyse was born on this day in 1787.",
+      "tag": "election",
+      "line": "Today is the anniversary of 2004 Ukrainian presidential election (2004).",
       "source": "wikimedia",
       "weight": 2
     }
