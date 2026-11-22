@@ -1,6 +1,6 @@
 {
-  "date": "2026-11-21",
-  "generated_at": "2026-11-21T16:47:22+00:00",
+  "date": "2026-11-22",
+  "generated_at": "2026-11-22T17:09:43+00:00",
   "signals": [
     {
       "tag": "november",
@@ -9,44 +9,44 @@
       "weight": 1
     },
     {
-      "tag": "space",
-      "line": "A rocket launches today: Falcon 9 Block 5 carrying USSF-317.",
-      "source": "launchlibrary",
-      "weight": 3
-    },
-    {
       "tag": "launch",
-      "line": "A rocket launches today: Falcon 9 Block 5 carrying USSF-317.",
+      "line": "A rocket launches today: Falcon 9 Block 5 carrying NROL-136.",
       "source": "launchlibrary",
       "weight": 3
     },
     {
-      "tag": "law",
-      "line": "Today is the anniversary of Constitution of the United States (1789).",
+      "tag": "space",
+      "line": "A rocket launches today: Falcon 9 Block 5 carrying NROL-136.",
+      "source": "launchlibrary",
+      "weight": 3
+    },
+    {
+      "tag": "election",
+      "line": "Today is the anniversary of 1990 Conservative Party leadership election (1990).",
       "source": "wikimedia",
       "weight": 2
     },
     {
       "tag": "democracy",
-      "line": "Today is the anniversary of Constitution of the United States (1789).",
+      "line": "Today is the anniversary of 1990 Conservative Party leadership election (1990).",
       "source": "wikimedia",
       "weight": 2
     },
     {
-      "tag": "relativity",
-      "line": "Today is the anniversary of Albert Einstein (1905).",
+      "tag": "revolution",
+      "line": "Today is the anniversary of Orange Revolution (2004).",
       "source": "wikimedia",
       "weight": 2
     },
     {
-      "tag": "physics",
-      "line": "Today is the anniversary of Albert Einstein (1905).",
+      "tag": "explorers",
+      "line": "René-Robert Cavelier, Sieur de La Salle was born on this day in 1643.",
       "source": "wikimedia",
       "weight": 2
     },
     {
-      "tag": "election",
-      "line": "Today is the anniversary of 2004 Ukrainian presidential election (2004).",
+      "tag": "poetry",
+      "line": "George Eliot was born on this day in 1819.",
       "source": "wikimedia",
       "weight": 2
     }
