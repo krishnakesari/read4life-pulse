@@ -1,6 +1,6 @@
 {
-  "date": "2026-11-22",
-  "generated_at": "2026-11-22T17:09:43+00:00",
+  "date": "2026-11-23",
+  "generated_at": "2026-11-23T21:26:38+00:00",
   "signals": [
     {
       "tag": "november",
@@ -10,43 +10,43 @@
     },
     {
       "tag": "launch",
-      "line": "A rocket launches today: Falcon 9 Block 5 carrying NROL-136.",
+      "line": "A rocket launches this week: Soyuz 2.1b carrying Progress MS-36 (97P).",
       "source": "launchlibrary",
       "weight": 3
     },
     {
       "tag": "space",
-      "line": "A rocket launches today: Falcon 9 Block 5 carrying NROL-136.",
+      "line": "A rocket launches this week: Soyuz 2.1b carrying Progress MS-36 (97P).",
       "source": "launchlibrary",
       "weight": 3
     },
     {
-      "tag": "election",
-      "line": "Today is the anniversary of 1990 Conservative Party leadership election (1990).",
-      "source": "wikimedia",
-      "weight": 2
-    },
-    {
-      "tag": "democracy",
-      "line": "Today is the anniversary of 1990 Conservative Party leadership election (1990).",
-      "source": "wikimedia",
-      "weight": 2
-    },
-    {
       "tag": "revolution",
-      "line": "Today is the anniversary of Orange Revolution (2004).",
+      "line": "Today is the anniversary of Mexican Revolution (1914).",
+      "source": "wikimedia",
+      "weight": 2
+    },
+    {
+      "tag": "astronomy",
+      "line": "Today is the anniversary of Andromeda Galaxy (1924).",
       "source": "wikimedia",
       "weight": 2
     },
     {
       "tag": "explorers",
-      "line": "René-Robert Cavelier, Sieur de La Salle was born on this day in 1643.",
+      "line": "Today is the anniversary of Expedition 6 (2002).",
       "source": "wikimedia",
       "weight": 2
     },
     {
-      "tag": "poetry",
-      "line": "George Eliot was born on this day in 1819.",
+      "tag": "discovery",
+      "line": "Today is the anniversary of Expedition 6 (2002).",
+      "source": "wikimedia",
+      "weight": 2
+    },
+    {
+      "tag": "election",
+      "line": "Today is the anniversary of 2005 Liberian general election (2005).",
       "source": "wikimedia",
       "weight": 2
     }
