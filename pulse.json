@@ -1,7 +1,19 @@
 {
-  "date": "2026-11-23",
-  "generated_at": "2026-11-23T21:26:38+00:00",
+  "date": "2026-11-24",
+  "generated_at": "2026-11-24T20:10:02+00:00",
   "signals": [
+    {
+      "tag": "moon",
+      "line": "Tonight's Moon is full.",
+      "source": "computed",
+      "weight": 3
+    },
+    {
+      "tag": "night",
+      "line": "Tonight's Moon is full.",
+      "source": "computed",
+      "weight": 3
+    },
     {
       "tag": "november",
       "line": "It's November.",
@@ -9,44 +21,32 @@
       "weight": 1
     },
     {
-      "tag": "launch",
-      "line": "A rocket launches this week: Soyuz 2.1b carrying Progress MS-36 (97P).",
-      "source": "launchlibrary",
-      "weight": 3
-    },
-    {
       "tag": "space",
-      "line": "A rocket launches this week: Soyuz 2.1b carrying Progress MS-36 (97P).",
+      "line": "A rocket launches today: Soyuz 2.1b carrying Progress MS-36 (97P).",
       "source": "launchlibrary",
       "weight": 3
     },
     {
-      "tag": "revolution",
-      "line": "Today is the anniversary of Mexican Revolution (1914).",
+      "tag": "launch",
+      "line": "A rocket launches today: Soyuz 2.1b carrying Progress MS-36 (97P).",
+      "source": "launchlibrary",
+      "weight": 3
+    },
+    {
+      "tag": "evolution",
+      "line": "Today is the anniversary of Charles Darwin (1859).",
       "source": "wikimedia",
       "weight": 2
     },
     {
-      "tag": "astronomy",
-      "line": "Today is the anniversary of Andromeda Galaxy (1924).",
-      "source": "wikimedia",
-      "weight": 2
-    },
-    {
-      "tag": "explorers",
-      "line": "Today is the anniversary of Expedition 6 (2002).",
-      "source": "wikimedia",
-      "weight": 2
-    },
-    {
-      "tag": "discovery",
-      "line": "Today is the anniversary of Expedition 6 (2002).",
+      "tag": "books",
+      "line": "Today is the anniversary of Digital library (2009).",
       "source": "wikimedia",
       "weight": 2
     },
     {
       "tag": "election",
-      "line": "Today is the anniversary of 2005 Liberian general election (2005).",
+      "line": "Today is the anniversary of 2022 Malaysian general election (2022).",
       "source": "wikimedia",
       "weight": 2
     }
