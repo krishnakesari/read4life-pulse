@@ -1,19 +1,7 @@
 {
-  "date": "2026-11-24",
-  "generated_at": "2026-11-24T20:10:02+00:00",
+  "date": "2026-11-25",
+  "generated_at": "2026-11-25T19:17:01+00:00",
   "signals": [
-    {
-      "tag": "moon",
-      "line": "Tonight's Moon is full.",
-      "source": "computed",
-      "weight": 3
-    },
-    {
-      "tag": "night",
-      "line": "Tonight's Moon is full.",
-      "source": "computed",
-      "weight": 3
-    },
     {
       "tag": "november",
       "line": "It's November.",
@@ -21,32 +9,32 @@
       "weight": 1
     },
     {
-      "tag": "space",
-      "line": "A rocket launches today: Soyuz 2.1b carrying Progress MS-36 (97P).",
-      "source": "launchlibrary",
-      "weight": 3
-    },
-    {
       "tag": "launch",
-      "line": "A rocket launches today: Soyuz 2.1b carrying Progress MS-36 (97P).",
+      "line": "A rocket launches today: Long March 2F/G carrying Shenzhou 24.",
       "source": "launchlibrary",
       "weight": 3
     },
     {
-      "tag": "evolution",
-      "line": "Today is the anniversary of Charles Darwin (1859).",
+      "tag": "space",
+      "line": "A rocket launches today: Long March 2F/G carrying Shenzhou 24.",
+      "source": "launchlibrary",
+      "weight": 3
+    },
+    {
+      "tag": "relativity",
+      "line": "Today is the anniversary of Albert Einstein (1915).",
       "source": "wikimedia",
       "weight": 2
     },
     {
-      "tag": "books",
-      "line": "Today is the anniversary of Digital library (2009).",
+      "tag": "physics",
+      "line": "Today is the anniversary of Albert Einstein (1915).",
       "source": "wikimedia",
       "weight": 2
     },
     {
-      "tag": "election",
-      "line": "Today is the anniversary of 2022 Malaysian general election (2022).",
+      "tag": "poetry",
+      "line": "Lope de Vega was born on this day in 1562.",
       "source": "wikimedia",
       "weight": 2
     }
