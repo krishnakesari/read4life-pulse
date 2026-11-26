@@ -1,6 +1,6 @@
 {
-  "date": "2026-11-25",
-  "generated_at": "2026-11-25T19:17:01+00:00",
+  "date": "2026-11-26",
+  "generated_at": "2026-11-26T19:00:24+00:00",
   "signals": [
     {
       "tag": "november",
@@ -9,32 +9,44 @@
       "weight": 1
     },
     {
-      "tag": "launch",
-      "line": "A rocket launches today: Long March 2F/G carrying Shenzhou 24.",
-      "source": "launchlibrary",
-      "weight": 3
+      "tag": "family",
+      "line": "It's Thanksgiving Day.",
+      "source": "nager",
+      "weight": 5
     },
     {
       "tag": "space",
-      "line": "A rocket launches today: Long March 2F/G carrying Shenzhou 24.",
+      "line": "A rocket launches today: Long March 2D carrying Yaogan 49 Group 01.",
       "source": "launchlibrary",
       "weight": 3
     },
     {
-      "tag": "relativity",
-      "line": "Today is the anniversary of Albert Einstein (1915).",
+      "tag": "launch",
+      "line": "A rocket launches today: Long March 2D carrying Yaogan 49 Group 01.",
+      "source": "launchlibrary",
+      "weight": 3
+    },
+    {
+      "tag": "law",
+      "line": "Today is the anniversary of Constitution of India (1949).",
       "source": "wikimedia",
       "weight": 2
     },
     {
-      "tag": "physics",
-      "line": "Today is the anniversary of Albert Einstein (1915).",
+      "tag": "democracy",
+      "line": "Today is the anniversary of Constitution of India (1949).",
       "source": "wikimedia",
       "weight": 2
     },
     {
-      "tag": "poetry",
-      "line": "Lope de Vega was born on this day in 1562.",
+      "tag": "election",
+      "line": "Today is the anniversary of 2000 United States presidential election (2000).",
+      "source": "wikimedia",
+      "weight": 2
+    },
+    {
+      "tag": "mars",
+      "line": "Today is the anniversary of Mars Science Laboratory (2011).",
       "source": "wikimedia",
       "weight": 2
     }
