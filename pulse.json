@@ -1,6 +1,6 @@
 {
-  "date": "2026-11-28",
-  "generated_at": "2026-11-28T17:33:12+00:00",
+  "date": "2026-11-29",
+  "generated_at": "2026-11-29T17:52:54+00:00",
   "signals": [
     {
       "tag": "november",
@@ -9,46 +9,40 @@
       "weight": 1
     },
     {
-      "tag": "space",
-      "line": "A rocket launches this week: Long March 6C carrying Unknown Payload.",
-      "source": "launchlibrary",
-      "weight": 3
-    },
-    {
       "tag": "launch",
-      "line": "A rocket launches this week: Long March 6C carrying Unknown Payload.",
+      "line": "A rocket launches today: Long March 6C carrying 4 satellites.",
       "source": "launchlibrary",
       "weight": 3
     },
     {
-      "tag": "love",
-      "line": "Today is the anniversary of William Shakespeare (1582).",
-      "source": "wikimedia",
-      "weight": 2
+      "tag": "space",
+      "line": "A rocket launches today: Long March 6C carrying 4 satellites.",
+      "source": "launchlibrary",
+      "weight": 3
     },
     {
-      "tag": "poetry",
-      "line": "Today is the anniversary of William Shakespeare (1582).",
-      "source": "wikimedia",
-      "weight": 2
-    },
-    {
-      "tag": "election",
-      "line": "Today is the anniversary of 1893 New Zealand general election (1893).",
+      "tag": "law",
+      "line": "Today is the anniversary of Meiji Constitution (1890).",
       "source": "wikimedia",
       "weight": 2
     },
     {
       "tag": "democracy",
-      "line": "Today is the anniversary of 1893 New Zealand general election (1893).",
+      "line": "Today is the anniversary of Meiji Constitution (1890).",
       "source": "wikimedia",
       "weight": 2
     },
     {
-      "tag": "freedom",
-      "line": "Today is the anniversary of Albanian Declaration of Independence (1912).",
+      "tag": "poetry",
+      "line": "Andrés Bello was born on this day in 1781.",
       "source": "wikimedia",
       "weight": 2
+    },
+    {
+      "tag": "election",
+      "line": "People are looking up 2026 Victorian state election today.",
+      "source": "pageviews",
+      "weight": 1
     }
   ]
 }
