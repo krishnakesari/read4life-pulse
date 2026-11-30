@@ -1,6 +1,6 @@
 {
-  "date": "2026-11-29",
-  "generated_at": "2026-11-29T17:52:54+00:00",
+  "date": "2026-11-30",
+  "generated_at": "2026-11-30T22:37:19+00:00",
   "signals": [
     {
       "tag": "november",
@@ -9,40 +9,46 @@
       "weight": 1
     },
     {
-      "tag": "launch",
-      "line": "A rocket launches today: Long March 6C carrying 4 satellites.",
-      "source": "launchlibrary",
-      "weight": 3
-    },
-    {
       "tag": "space",
-      "line": "A rocket launches today: Long March 6C carrying 4 satellites.",
+      "line": "A rocket launches today: Falcon 9 Block 5 carrying USSF-380.",
       "source": "launchlibrary",
       "weight": 3
     },
     {
-      "tag": "law",
-      "line": "Today is the anniversary of Meiji Constitution (1890).",
+      "tag": "launch",
+      "line": "A rocket launches today: Falcon 9 Block 5 carrying USSF-380.",
+      "source": "launchlibrary",
+      "weight": 3
+    },
+    {
+      "tag": "explorers",
+      "line": "Today is the anniversary of Balmis Expedition (1803).",
       "source": "wikimedia",
       "weight": 2
     },
     {
-      "tag": "democracy",
-      "line": "Today is the anniversary of Meiji Constitution (1890).",
+      "tag": "discovery",
+      "line": "Today is the anniversary of Balmis Expedition (1803).",
       "source": "wikimedia",
       "weight": 2
     },
     {
       "tag": "poetry",
-      "line": "Andrés Bello was born on this day in 1781.",
+      "line": "Veronica Gambara was born on this day in 1485.",
       "source": "wikimedia",
       "weight": 2
     },
     {
-      "tag": "election",
-      "line": "People are looking up 2026 Victorian state election today.",
-      "source": "pageviews",
-      "weight": 1
+      "tag": "moon",
+      "line": "Tonight's sky, from NASA: NASA Science.",
+      "source": "nasa",
+      "weight": 2
+    },
+    {
+      "tag": "astronomy",
+      "line": "Tonight's sky, from NASA: NASA Science.",
+      "source": "nasa",
+      "weight": 2
     }
   ]
 }
