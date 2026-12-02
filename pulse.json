@@ -1,53 +1,53 @@
 {
-  "date": "2026-11-30",
-  "generated_at": "2026-11-30T22:37:19+00:00",
+  "date": "2026-12-02",
+  "generated_at": "2026-12-02T06:55:46+00:00",
   "signals": [
     {
-      "tag": "november",
-      "line": "It's November.",
+      "tag": "winter",
+      "line": "It's December.",
       "source": "computed",
       "weight": 1
     },
     {
-      "tag": "space",
-      "line": "A rocket launches today: Falcon 9 Block 5 carrying USSF-380.",
-      "source": "launchlibrary",
-      "weight": 3
+      "tag": "december",
+      "line": "It's December.",
+      "source": "computed",
+      "weight": 1
     },
     {
       "tag": "launch",
-      "line": "A rocket launches today: Falcon 9 Block 5 carrying USSF-380.",
+      "line": "A rocket launches today: Kuaizhou 11 carrying Unknown Payload.",
       "source": "launchlibrary",
       "weight": 3
     },
     {
-      "tag": "explorers",
-      "line": "Today is the anniversary of Balmis Expedition (1803).",
+      "tag": "space",
+      "line": "A rocket launches today: Kuaizhou 11 carrying Unknown Payload.",
+      "source": "launchlibrary",
+      "weight": 3
+    },
+    {
+      "tag": "fire",
+      "line": "Today is the anniversary of Great Fire of London (1697).",
       "source": "wikimedia",
       "weight": 2
     },
     {
-      "tag": "discovery",
-      "line": "Today is the anniversary of Balmis Expedition (1803).",
+      "tag": "london",
+      "line": "Today is the anniversary of Great Fire of London (1697).",
       "source": "wikimedia",
       "weight": 2
     },
     {
-      "tag": "poetry",
-      "line": "Veronica Gambara was born on this day in 1485.",
+      "tag": "city",
+      "line": "Today is the anniversary of Great Fire of London (1697).",
       "source": "wikimedia",
       "weight": 2
     },
     {
-      "tag": "moon",
-      "line": "Tonight's sky, from NASA: NASA Science.",
-      "source": "nasa",
-      "weight": 2
-    },
-    {
-      "tag": "astronomy",
-      "line": "Tonight's sky, from NASA: NASA Science.",
-      "source": "nasa",
+      "tag": "revolution",
+      "line": "Today is the anniversary of Cuban Revolution (1956).",
+      "source": "wikimedia",
       "weight": 2
     }
   ]
