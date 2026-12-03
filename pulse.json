@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-02",
-  "generated_at": "2026-12-02T06:55:46+00:00",
+  "date": "2026-12-03",
+  "generated_at": "2026-12-03T11:37:46+00:00",
   "signals": [
     {
       "tag": "winter",
@@ -15,38 +15,38 @@
       "weight": 1
     },
     {
-      "tag": "launch",
-      "line": "A rocket launches today: Kuaizhou 11 carrying Unknown Payload.",
-      "source": "launchlibrary",
-      "weight": 3
-    },
-    {
       "tag": "space",
-      "line": "A rocket launches today: Kuaizhou 11 carrying Unknown Payload.",
+      "line": "A rocket launches today: Soyuz 2.1b carrying 16 x Rassvet-3.",
       "source": "launchlibrary",
       "weight": 3
     },
     {
-      "tag": "fire",
-      "line": "Today is the anniversary of Great Fire of London (1697).",
-      "source": "wikimedia",
-      "weight": 2
-    },
-    {
-      "tag": "london",
-      "line": "Today is the anniversary of Great Fire of London (1697).",
-      "source": "wikimedia",
-      "weight": 2
-    },
-    {
-      "tag": "city",
-      "line": "Today is the anniversary of Great Fire of London (1697).",
-      "source": "wikimedia",
-      "weight": 2
+      "tag": "launch",
+      "line": "A rocket launches today: Soyuz 2.1b carrying 16 x Rassvet-3.",
+      "source": "launchlibrary",
+      "weight": 3
     },
     {
       "tag": "revolution",
-      "line": "Today is the anniversary of Cuban Revolution (1956).",
+      "line": "Today is the anniversary of American Revolution (1775).",
+      "source": "wikimedia",
+      "weight": 2
+    },
+    {
+      "tag": "election",
+      "line": "Today is the anniversary of 1800 United States presidential election (1800).",
+      "source": "wikimedia",
+      "weight": 2
+    },
+    {
+      "tag": "democracy",
+      "line": "Today is the anniversary of 1800 United States presidential election (1800).",
+      "source": "wikimedia",
+      "weight": 2
+    },
+    {
+      "tag": "moon",
+      "line": "Today is the anniversary of Himalia (moon) (1904).",
       "source": "wikimedia",
       "weight": 2
     }
