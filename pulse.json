@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-04",
-  "generated_at": "2026-12-04T17:59:19+00:00",
+  "date": "2026-12-05",
+  "generated_at": "2026-12-05T18:00:43+00:00",
   "signals": [
     {
       "tag": "winter",
@@ -15,38 +15,38 @@
       "weight": 1
     },
     {
-      "tag": "launch",
-      "line": "A rocket launches today: Falcon 9 Block 5 carrying CHORUS.",
-      "source": "launchlibrary",
-      "weight": 3
-    },
-    {
       "tag": "space",
-      "line": "A rocket launches today: Falcon 9 Block 5 carrying CHORUS.",
+      "line": "A rocket launches today: Falcon 9 Block 5 carrying NROL-132.",
       "source": "launchlibrary",
       "weight": 3
     },
     {
-      "tag": "democracy",
-      "line": "Today is the anniversary of Independence of Finland (1917).",
-      "source": "wikimedia",
-      "weight": 2
+      "tag": "launch",
+      "line": "A rocket launches today: Falcon 9 Block 5 carrying NROL-132.",
+      "source": "launchlibrary",
+      "weight": 3
     },
     {
-      "tag": "freedom",
-      "line": "Today is the anniversary of Independence of Finland (1917).",
+      "tag": "explorers",
+      "line": "Today is the anniversary of Imperial Trans-Antarctic Expedition (1914).",
       "source": "wikimedia",
       "weight": 2
     },
     {
       "tag": "discovery",
-      "line": "Today is the anniversary of The Mothers of Invention (1971).",
+      "line": "Today is the anniversary of Imperial Trans-Antarctic Expedition (1914).",
       "source": "wikimedia",
       "weight": 2
     },
     {
-      "tag": "technology",
-      "line": "Today is the anniversary of The Mothers of Invention (1971).",
+      "tag": "law",
+      "line": "Today is the anniversary of Twenty-first Amendment to the United States Constitution (1933).",
+      "source": "wikimedia",
+      "weight": 2
+    },
+    {
+      "tag": "democracy",
+      "line": "Today is the anniversary of Twenty-first Amendment to the United States Constitution (1933).",
       "source": "wikimedia",
       "weight": 2
     }
