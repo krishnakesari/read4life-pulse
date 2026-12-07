@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-06",
-  "generated_at": "2026-12-06T17:53:43+00:00",
+  "date": "2026-12-07",
+  "generated_at": "2026-12-07T22:53:07+00:00",
   "signals": [
     {
       "tag": "winter",
@@ -16,37 +16,37 @@
     },
     {
       "tag": "space",
-      "line": "A rocket launches this week: Falcon 9 Block 5 carrying OneWeb 21.",
+      "line": "A rocket launches today: Falcon 9 Block 5 carrying OneWeb 21.",
       "source": "launchlibrary",
       "weight": 3
     },
     {
       "tag": "launch",
-      "line": "A rocket launches this week: Falcon 9 Block 5 carrying OneWeb 21.",
+      "line": "A rocket launches today: Falcon 9 Block 5 carrying OneWeb 21.",
       "source": "launchlibrary",
       "weight": 3
     },
     {
-      "tag": "democracy",
-      "line": "Today is the anniversary of Finnish Declaration of Independence (1917).",
-      "source": "wikimedia",
-      "weight": 2
-    },
-    {
-      "tag": "freedom",
-      "line": "Today is the anniversary of Finnish Declaration of Independence (1917).",
-      "source": "wikimedia",
-      "weight": 2
-    },
-    {
-      "tag": "revolution",
-      "line": "Today is the anniversary of Hungarian Revolution of 1956 (1956).",
-      "source": "wikimedia",
-      "weight": 2
-    },
-    {
       "tag": "law",
-      "line": "Today is the anniversary of Twenty-fifth Amendment to the United States Constitution (1973).",
+      "line": "Today is the anniversary of Constitution of the United States (1787).",
+      "source": "wikimedia",
+      "weight": 2
+    },
+    {
+      "tag": "democracy",
+      "line": "Today is the anniversary of Constitution of the United States (1787).",
+      "source": "wikimedia",
+      "weight": 2
+    },
+    {
+      "tag": "relativity",
+      "line": "Today is the anniversary of Albert Einstein (1932).",
+      "source": "wikimedia",
+      "weight": 2
+    },
+    {
+      "tag": "physics",
+      "line": "Today is the anniversary of Albert Einstein (1932).",
       "source": "wikimedia",
       "weight": 2
     }
