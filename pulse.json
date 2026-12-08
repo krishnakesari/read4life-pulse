@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-07",
-  "generated_at": "2026-12-07T22:53:07+00:00",
+  "date": "2026-12-08",
+  "generated_at": "2026-12-08T21:23:02+00:00",
   "signals": [
     {
       "tag": "winter",
@@ -15,38 +15,38 @@
       "weight": 1
     },
     {
-      "tag": "space",
-      "line": "A rocket launches today: Falcon 9 Block 5 carrying OneWeb 21.",
+      "tag": "launch",
+      "line": "A rocket launches this week: Long March 4B carrying Unknown Payload.",
       "source": "launchlibrary",
       "weight": 3
     },
     {
-      "tag": "launch",
-      "line": "A rocket launches today: Falcon 9 Block 5 carrying OneWeb 21.",
+      "tag": "space",
+      "line": "A rocket launches this week: Long March 4B carrying Unknown Payload.",
       "source": "launchlibrary",
       "weight": 3
     },
     {
       "tag": "law",
-      "line": "Today is the anniversary of Constitution of the United States (1787).",
+      "line": "Today is the anniversary of Apostolic constitution (1854).",
       "source": "wikimedia",
       "weight": 2
     },
     {
       "tag": "democracy",
-      "line": "Today is the anniversary of Constitution of the United States (1787).",
+      "line": "Today is the anniversary of Apostolic constitution (1854).",
       "source": "wikimedia",
       "weight": 2
     },
     {
-      "tag": "relativity",
-      "line": "Today is the anniversary of Albert Einstein (1932).",
+      "tag": "freedom",
+      "line": "Today is the anniversary of Independence of Singapore Agreement 1965 (2025).",
       "source": "wikimedia",
       "weight": 2
     },
     {
-      "tag": "physics",
-      "line": "Today is the anniversary of Albert Einstein (1932).",
+      "tag": "poetry",
+      "line": "Horace was born on this day in -65.",
       "source": "wikimedia",
       "weight": 2
     }
