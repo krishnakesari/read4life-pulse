@@ -1,7 +1,19 @@
 {
-  "date": "2026-12-08",
-  "generated_at": "2026-12-08T21:23:02+00:00",
+  "date": "2026-12-09",
+  "generated_at": "2026-12-10T00:06:53+00:00",
   "signals": [
+    {
+      "tag": "moon",
+      "line": "Tonight is a new Moon — the darkest sky of the month.",
+      "source": "computed",
+      "weight": 2
+    },
+    {
+      "tag": "night",
+      "line": "Tonight is a new Moon — the darkest sky of the month.",
+      "source": "computed",
+      "weight": 2
+    },
     {
       "tag": "winter",
       "line": "It's December.",
@@ -16,37 +28,25 @@
     },
     {
       "tag": "launch",
-      "line": "A rocket launches this week: Long March 4B carrying Unknown Payload.",
+      "line": "A rocket launches today: Long March 4B carrying Unknown Payload.",
       "source": "launchlibrary",
       "weight": 3
     },
     {
       "tag": "space",
-      "line": "A rocket launches this week: Long March 4B carrying Unknown Payload.",
+      "line": "A rocket launches today: Long March 4B carrying Unknown Payload.",
       "source": "launchlibrary",
       "weight": 3
     },
     {
       "tag": "law",
-      "line": "Today is the anniversary of Apostolic constitution (1854).",
+      "line": "Today is the anniversary of Spanish Constitution of 1931 (1931).",
       "source": "wikimedia",
       "weight": 2
     },
     {
       "tag": "democracy",
-      "line": "Today is the anniversary of Apostolic constitution (1854).",
-      "source": "wikimedia",
-      "weight": 2
-    },
-    {
-      "tag": "freedom",
-      "line": "Today is the anniversary of Independence of Singapore Agreement 1965 (2025).",
-      "source": "wikimedia",
-      "weight": 2
-    },
-    {
-      "tag": "poetry",
-      "line": "Horace was born on this day in -65.",
+      "line": "Today is the anniversary of Spanish Constitution of 1931 (1931).",
       "source": "wikimedia",
       "weight": 2
     }
