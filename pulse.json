@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-10",
-  "generated_at": "2026-12-11T02:38:16+00:00",
+  "date": "2026-12-11",
+  "generated_at": "2026-12-12T02:29:35+00:00",
   "signals": [
     {
       "tag": "winter",
@@ -15,38 +15,38 @@
       "weight": 1
     },
     {
-      "tag": "author:emily-dickinson",
-      "line": "Emily Dickinson was born on this day in 1830.",
-      "source": "wikimedia",
-      "weight": 4
+      "tag": "space",
+      "line": "A rocket launches today: Long March 4B carrying Gaofen 7-02.",
+      "source": "launchlibrary",
+      "weight": 3
     },
     {
       "tag": "launch",
-      "line": "A rocket launches this week: Long March 4B carrying Unknown Payload.",
+      "line": "A rocket launches today: Long March 4B carrying Gaofen 7-02.",
       "source": "launchlibrary",
       "weight": 3
     },
     {
-      "tag": "space",
-      "line": "A rocket launches this week: Long March 4B carrying Unknown Payload.",
-      "source": "launchlibrary",
-      "weight": 3
-    },
-    {
-      "tag": "law",
-      "line": "Today is the anniversary of Constitution of Thailand (1932).",
+      "tag": "explorers",
+      "line": "Today is the anniversary of Antonio de Vea expedition (1675).",
       "source": "wikimedia",
       "weight": 2
     },
     {
-      "tag": "democracy",
-      "line": "Today is the anniversary of Constitution of Thailand (1932).",
+      "tag": "discovery",
+      "line": "Today is the anniversary of Antonio de Vea expedition (1675).",
       "source": "wikimedia",
       "weight": 2
     },
     {
       "tag": "revolution",
-      "line": "Today is the anniversary of Mongolian Revolution of 1990 (1989).",
+      "line": "Today is the anniversary of Glorious Revolution (1688).",
+      "source": "wikimedia",
+      "weight": 2
+    },
+    {
+      "tag": "moon",
+      "line": "Today is the anniversary of Apollo 17 (1972).",
       "source": "wikimedia",
       "weight": 2
     }
