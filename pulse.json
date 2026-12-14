@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-12",
-  "generated_at": "2026-12-13T01:11:31+00:00",
+  "date": "2026-12-13",
+  "generated_at": "2026-12-14T00:55:26+00:00",
   "signals": [
     {
       "tag": "winter",
@@ -15,34 +15,28 @@
       "weight": 1
     },
     {
-      "tag": "launch",
-      "line": "A rocket launches this week: Electron carrying BlackSky Gen-3 6.",
-      "source": "launchlibrary",
-      "weight": 3
-    },
-    {
       "tag": "space",
-      "line": "A rocket launches this week: Electron carrying BlackSky Gen-3 6.",
+      "line": "A rocket launches this week: Falcon 9 Block 5 carrying USSF-321.",
       "source": "launchlibrary",
       "weight": 3
     },
     {
-      "tag": "law",
-      "line": "Today is the anniversary of Constitution of the United States (1787).",
+      "tag": "launch",
+      "line": "A rocket launches this week: Falcon 9 Block 5 carrying USSF-321.",
+      "source": "launchlibrary",
+      "weight": 3
+    },
+    {
+      "tag": "moon",
+      "line": "Today is the anniversary of Apollo program (1972).",
       "source": "wikimedia",
       "weight": 2
     },
     {
-      "tag": "democracy",
-      "line": "Today is the anniversary of Constitution of the United States (1787).",
+      "tag": "poetry",
+      "line": "Jean Gerson was born on this day in 1363.",
       "source": "wikimedia",
       "weight": 2
-    },
-    {
-      "tag": "election",
-      "line": "People are looking up 2026 Israeli legislative election today.",
-      "source": "pageviews",
-      "weight": 1
     }
   ]
 }
