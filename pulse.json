@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-13",
-  "generated_at": "2026-12-14T00:55:26+00:00",
+  "date": "2026-12-15",
+  "generated_at": "2026-12-15T06:40:21+00:00",
   "signals": [
     {
       "tag": "winter",
@@ -15,28 +15,34 @@
       "weight": 1
     },
     {
-      "tag": "space",
-      "line": "A rocket launches this week: Falcon 9 Block 5 carrying USSF-321.",
-      "source": "launchlibrary",
-      "weight": 3
-    },
-    {
       "tag": "launch",
-      "line": "A rocket launches this week: Falcon 9 Block 5 carrying USSF-321.",
+      "line": "A rocket launches this week: Kinetica 1 carrying Unknown Payload.",
       "source": "launchlibrary",
       "weight": 3
     },
     {
-      "tag": "moon",
-      "line": "Today is the anniversary of Apollo program (1972).",
-      "source": "wikimedia",
-      "weight": 2
+      "tag": "space",
+      "line": "A rocket launches this week: Kinetica 1 carrying Unknown Payload.",
+      "source": "launchlibrary",
+      "weight": 3
     },
     {
       "tag": "poetry",
-      "line": "Jean Gerson was born on this day in 1363.",
+      "line": "Hans Carossa was born on this day in 1878.",
       "source": "wikimedia",
       "weight": 2
+    },
+    {
+      "tag": "robots",
+      "line": "People are looking up I, Robot (film) today.",
+      "source": "pageviews",
+      "weight": 1
+    },
+    {
+      "tag": "machines",
+      "line": "People are looking up I, Robot (film) today.",
+      "source": "pageviews",
+      "weight": 1
     }
   ]
 }
