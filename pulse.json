@@ -1,6 +1,6 @@
 {
   "date": "2026-12-15",
-  "generated_at": "2026-12-15T06:40:21+00:00",
+  "generated_at": "2026-12-16T04:20:33+00:00",
   "signals": [
     {
       "tag": "winter",
@@ -16,13 +16,13 @@
     },
     {
       "tag": "launch",
-      "line": "A rocket launches this week: Kinetica 1 carrying Unknown Payload.",
+      "line": "A rocket launches this week: Kinetica 1 carrying 2 satellites.",
       "source": "launchlibrary",
       "weight": 3
     },
     {
       "tag": "space",
-      "line": "A rocket launches this week: Kinetica 1 carrying Unknown Payload.",
+      "line": "A rocket launches this week: Kinetica 1 carrying 2 satellites.",
       "source": "launchlibrary",
       "weight": 3
     },
