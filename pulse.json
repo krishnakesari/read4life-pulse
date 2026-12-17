@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-16",
-  "generated_at": "2026-12-16T19:28:00+00:00",
+  "date": "2026-12-17",
+  "generated_at": "2026-12-17T15:49:27+00:00",
   "signals": [
     {
       "tag": "winter",
@@ -15,38 +15,38 @@
       "weight": 1
     },
     {
-      "tag": "author:jane-austen",
-      "line": "Jane Austen was born on this day in 1775.",
-      "source": "wikimedia",
-      "weight": 4
-    },
-    {
       "tag": "launch",
-      "line": "A rocket launches today: Kinetica 1 carrying 2 satellites.",
+      "line": "A rocket launches today: Falcon 9 Block 5 carrying USSF-491.",
       "source": "launchlibrary",
       "weight": 3
     },
     {
       "tag": "space",
-      "line": "A rocket launches today: Kinetica 1 carrying 2 satellites.",
+      "line": "A rocket launches today: Falcon 9 Block 5 carrying USSF-491.",
       "source": "launchlibrary",
       "weight": 3
     },
     {
       "tag": "revolution",
-      "line": "Today is the anniversary of American Revolution (1773).",
+      "line": "Today is the anniversary of American Revolution (1777).",
       "source": "wikimedia",
       "weight": 2
     },
     {
-      "tag": "democracy",
-      "line": "Today is the anniversary of Independence Day (Bahrain) (1971).",
+      "tag": "fire",
+      "line": "Today is the anniversary of Great Fire of New York (1835).",
       "source": "wikimedia",
       "weight": 2
     },
     {
-      "tag": "freedom",
-      "line": "Today is the anniversary of Independence Day (Bahrain) (1971).",
+      "tag": "evolution",
+      "line": "Today is the anniversary of Darwin rebellion (1918).",
+      "source": "wikimedia",
+      "weight": 2
+    },
+    {
+      "tag": "election",
+      "line": "Today is the anniversary of 1989 Brazilian presidential election (1989).",
       "source": "wikimedia",
       "weight": 2
     }
