@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-17",
-  "generated_at": "2026-12-17T15:49:27+00:00",
+  "date": "2026-12-18",
+  "generated_at": "2026-12-18T15:46:57+00:00",
   "signals": [
     {
       "tag": "winter",
@@ -16,37 +16,37 @@
     },
     {
       "tag": "launch",
-      "line": "A rocket launches today: Falcon 9 Block 5 carrying USSF-491.",
+      "line": "A rocket launches today: Long March 6A carrying Unknown Payload.",
       "source": "launchlibrary",
       "weight": 3
     },
     {
       "tag": "space",
-      "line": "A rocket launches today: Falcon 9 Block 5 carrying USSF-491.",
+      "line": "A rocket launches today: Long March 6A carrying Unknown Payload.",
       "source": "launchlibrary",
       "weight": 3
     },
     {
-      "tag": "revolution",
-      "line": "Today is the anniversary of American Revolution (1777).",
+      "tag": "law",
+      "line": "Today is the anniversary of Constitution of the United States (1787).",
       "source": "wikimedia",
       "weight": 2
     },
     {
-      "tag": "fire",
-      "line": "Today is the anniversary of Great Fire of New York (1835).",
+      "tag": "democracy",
+      "line": "Today is the anniversary of Constitution of the United States (1787).",
       "source": "wikimedia",
       "weight": 2
     },
     {
-      "tag": "evolution",
-      "line": "Today is the anniversary of Darwin rebellion (1918).",
+      "tag": "moon",
+      "line": "Today is the anniversary of Epimetheus (moon) (1966).",
       "source": "wikimedia",
       "weight": 2
     },
     {
       "tag": "election",
-      "line": "Today is the anniversary of 1989 Brazilian presidential election (1989).",
+      "line": "Today is the anniversary of 2003 California gubernatorial recall election (2002).",
       "source": "wikimedia",
       "weight": 2
     }
