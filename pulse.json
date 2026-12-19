@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-18",
-  "generated_at": "2026-12-18T15:46:57+00:00",
+  "date": "2026-12-19",
+  "generated_at": "2026-12-19T14:59:39+00:00",
   "signals": [
     {
       "tag": "winter",
@@ -15,38 +15,38 @@
       "weight": 1
     },
     {
-      "tag": "launch",
-      "line": "A rocket launches today: Long March 6A carrying Unknown Payload.",
-      "source": "launchlibrary",
-      "weight": 3
-    },
-    {
       "tag": "space",
-      "line": "A rocket launches today: Long March 6A carrying Unknown Payload.",
+      "line": "A rocket launches today: Falcon 9 Block 5 carrying Amazon Leo (LF-04).",
       "source": "launchlibrary",
       "weight": 3
     },
     {
-      "tag": "law",
-      "line": "Today is the anniversary of Constitution of the United States (1787).",
+      "tag": "launch",
+      "line": "A rocket launches today: Falcon 9 Block 5 carrying Amazon Leo (LF-04).",
+      "source": "launchlibrary",
+      "weight": 3
+    },
+    {
+      "tag": "election",
+      "line": "Today is the anniversary of 1940 Finnish presidential election (1940).",
       "source": "wikimedia",
       "weight": 2
     },
     {
       "tag": "democracy",
-      "line": "Today is the anniversary of Constitution of the United States (1787).",
+      "line": "Today is the anniversary of 1940 Finnish presidential election (1940).",
       "source": "wikimedia",
       "weight": 2
     },
     {
       "tag": "moon",
-      "line": "Today is the anniversary of Epimetheus (moon) (1966).",
+      "line": "Today is the anniversary of Apollo program (1972).",
       "source": "wikimedia",
       "weight": 2
     },
     {
-      "tag": "election",
-      "line": "Today is the anniversary of 2003 California gubernatorial recall election (2002).",
+      "tag": "law",
+      "line": "Today is the anniversary of Twenty-fifth Amendment to the United States Constitution (1974).",
       "source": "wikimedia",
       "weight": 2
     }
