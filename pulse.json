@@ -1,12 +1,12 @@
 {
-  "date": "2026-12-19",
-  "generated_at": "2026-12-19T14:59:39+00:00",
+  "date": "2026-12-20",
+  "generated_at": "2026-12-20T15:15:34+00:00",
   "signals": [
     {
       "tag": "winter",
-      "line": "It's December.",
+      "line": "Today is the winter solstice.",
       "source": "computed",
-      "weight": 1
+      "weight": 4
     },
     {
       "tag": "december",
@@ -15,38 +15,32 @@
       "weight": 1
     },
     {
-      "tag": "space",
-      "line": "A rocket launches today: Falcon 9 Block 5 carrying Amazon Leo (LF-04).",
+      "tag": "launch",
+      "line": "A rocket launches today: Falcon 9 Block 5 carrying Starlink Group 15-21.",
       "source": "launchlibrary",
       "weight": 3
     },
     {
-      "tag": "launch",
-      "line": "A rocket launches today: Falcon 9 Block 5 carrying Amazon Leo (LF-04).",
+      "tag": "space",
+      "line": "A rocket launches today: Falcon 9 Block 5 carrying Starlink Group 15-21.",
       "source": "launchlibrary",
       "weight": 3
     },
     {
       "tag": "election",
-      "line": "Today is the anniversary of 1940 Finnish presidential election (1940).",
+      "line": "Today is the anniversary of 1848 French presidential election (1848).",
       "source": "wikimedia",
       "weight": 2
     },
     {
       "tag": "democracy",
-      "line": "Today is the anniversary of 1940 Finnish presidential election (1940).",
+      "line": "Today is the anniversary of 1848 French presidential election (1848).",
       "source": "wikimedia",
       "weight": 2
     },
     {
-      "tag": "moon",
-      "line": "Today is the anniversary of Apollo program (1972).",
-      "source": "wikimedia",
-      "weight": 2
-    },
-    {
-      "tag": "law",
-      "line": "Today is the anniversary of Twenty-fifth Amendment to the United States Constitution (1974).",
+      "tag": "poetry",
+      "line": "Laura M. Thurston was born on this day in 1812.",
       "source": "wikimedia",
       "weight": 2
     }
