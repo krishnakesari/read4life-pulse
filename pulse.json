@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-20",
-  "generated_at": "2026-12-20T15:15:34+00:00",
+  "date": "2026-12-21",
+  "generated_at": "2026-12-21T18:59:06+00:00",
   "signals": [
     {
       "tag": "winter",
@@ -15,32 +15,38 @@
       "weight": 1
     },
     {
-      "tag": "launch",
-      "line": "A rocket launches today: Falcon 9 Block 5 carrying Starlink Group 15-21.",
-      "source": "launchlibrary",
-      "weight": 3
-    },
-    {
       "tag": "space",
-      "line": "A rocket launches today: Falcon 9 Block 5 carrying Starlink Group 15-21.",
+      "line": "A rocket launches today: Long March 8A carrying SatNet LEO Group 32.",
       "source": "launchlibrary",
       "weight": 3
     },
     {
-      "tag": "election",
-      "line": "Today is the anniversary of 1848 French presidential election (1848).",
+      "tag": "launch",
+      "line": "A rocket launches today: Long March 8A carrying SatNet LEO Group 32.",
+      "source": "launchlibrary",
+      "weight": 3
+    },
+    {
+      "tag": "explorers",
+      "line": "Today is the anniversary of Challenger expedition (1872).",
       "source": "wikimedia",
       "weight": 2
     },
     {
-      "tag": "democracy",
-      "line": "Today is the anniversary of 1848 French presidential election (1848).",
+      "tag": "discovery",
+      "line": "Today is the anniversary of Challenger expedition (1872).",
+      "source": "wikimedia",
+      "weight": 2
+    },
+    {
+      "tag": "moon",
+      "line": "Today is the anniversary of Apollo program (1968).",
       "source": "wikimedia",
       "weight": 2
     },
     {
       "tag": "poetry",
-      "line": "Laura M. Thurston was born on this day in 1812.",
+      "line": "Thomas Bracken was born on this day in 1843.",
       "source": "wikimedia",
       "weight": 2
     }
