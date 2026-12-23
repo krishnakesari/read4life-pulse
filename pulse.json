@@ -1,12 +1,12 @@
 {
-  "date": "2026-12-22",
-  "generated_at": "2026-12-22T16:47:47+00:00",
+  "date": "2026-12-23",
+  "generated_at": "2026-12-23T16:39:23+00:00",
   "signals": [
     {
       "tag": "winter",
-      "line": "Today is the winter solstice.",
+      "line": "It's December.",
       "source": "computed",
-      "weight": 4
+      "weight": 1
     },
     {
       "tag": "december",
@@ -16,37 +16,37 @@
     },
     {
       "tag": "launch",
-      "line": "A rocket launches today: Soyuz 2.1b/Fregat carrying Kosmos (EKS 7/Tundra 7?).",
+      "line": "A rocket launches today: Electron carrying LOX'd & Loaded (LOXSAT 1).",
       "source": "launchlibrary",
       "weight": 3
     },
     {
       "tag": "space",
-      "line": "A rocket launches today: Soyuz 2.1b/Fregat carrying Kosmos (EKS 7/Tundra 7?).",
+      "line": "A rocket launches today: Electron carrying LOX'd & Loaded (LOXSAT 1).",
       "source": "launchlibrary",
       "weight": 3
     },
     {
-      "tag": "election",
-      "line": "Today is the anniversary of 1636 imperial election (1636).",
+      "tag": "revolution",
+      "line": "Today is the anniversary of Glorious Revolution (1688).",
       "source": "wikimedia",
       "weight": 2
     },
     {
       "tag": "democracy",
-      "line": "Today is the anniversary of 1636 imperial election (1636).",
+      "line": "Today is the anniversary of 1990 Slovenian independence referendum (1990).",
       "source": "wikimedia",
       "weight": 2
     },
     {
-      "tag": "politics",
-      "line": "Today is the anniversary of Library of Congress (1825).",
+      "tag": "freedom",
+      "line": "Today is the anniversary of 1990 Slovenian independence referendum (1990).",
       "source": "wikimedia",
       "weight": 2
     },
     {
-      "tag": "books",
-      "line": "Today is the anniversary of Library of Congress (1825).",
+      "tag": "poetry",
+      "line": "Martin Opitz was born on this day in 1597.",
       "source": "wikimedia",
       "weight": 2
     }
