@@ -1,7 +1,19 @@
 {
-  "date": "2026-12-23",
-  "generated_at": "2026-12-23T16:39:23+00:00",
+  "date": "2026-12-24",
+  "generated_at": "2026-12-24T16:30:58+00:00",
   "signals": [
+    {
+      "tag": "moon",
+      "line": "Tonight's Moon is full.",
+      "source": "computed",
+      "weight": 3
+    },
+    {
+      "tag": "night",
+      "line": "Tonight's Moon is full.",
+      "source": "computed",
+      "weight": 3
+    },
     {
       "tag": "winter",
       "line": "It's December.",
@@ -15,38 +27,26 @@
       "weight": 1
     },
     {
-      "tag": "launch",
-      "line": "A rocket launches today: Electron carrying LOX'd & Loaded (LOXSAT 1).",
-      "source": "launchlibrary",
-      "weight": 3
-    },
-    {
       "tag": "space",
-      "line": "A rocket launches today: Electron carrying LOX'd & Loaded (LOXSAT 1).",
+      "line": "A rocket launches today: Long March 2C carrying Yaogan 51-01 to 03.",
       "source": "launchlibrary",
       "weight": 3
     },
     {
-      "tag": "revolution",
-      "line": "Today is the anniversary of Glorious Revolution (1688).",
-      "source": "wikimedia",
-      "weight": 2
+      "tag": "launch",
+      "line": "A rocket launches today: Long March 2C carrying Yaogan 51-01 to 03.",
+      "source": "launchlibrary",
+      "weight": 3
     },
     {
-      "tag": "democracy",
-      "line": "Today is the anniversary of 1990 Slovenian independence referendum (1990).",
-      "source": "wikimedia",
-      "weight": 2
-    },
-    {
-      "tag": "freedom",
-      "line": "Today is the anniversary of 1990 Slovenian independence referendum (1990).",
+      "tag": "evolution",
+      "line": "Today is the anniversary of Darwin, Northern Territory (1974).",
       "source": "wikimedia",
       "weight": 2
     },
     {
       "tag": "poetry",
-      "line": "Martin Opitz was born on this day in 1597.",
+      "line": "George Crabbe was born on this day in 1754.",
       "source": "wikimedia",
       "weight": 2
     }
