@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-26",
-  "generated_at": "2026-12-26T15:42:33+00:00",
+  "date": "2026-12-27",
+  "generated_at": "2026-12-27T16:11:58+00:00",
   "signals": [
     {
       "tag": "winter",
@@ -15,38 +15,38 @@
       "weight": 1
     },
     {
-      "tag": "launch",
-      "line": "A rocket launches today: Soyuz 2.1b/Fregat carrying Kosmos (EKS 7/Tundra 7?).",
-      "source": "launchlibrary",
-      "weight": 3
-    },
-    {
       "tag": "space",
-      "line": "A rocket launches today: Soyuz 2.1b/Fregat carrying Kosmos (EKS 7/Tundra 7?).",
+      "line": "A rocket launches today: Smart Dragon 3 carrying Geely Constellation Group 07.",
       "source": "launchlibrary",
       "weight": 3
     },
     {
-      "tag": "law",
-      "line": "Today is the anniversary of Civil Constitution of the Clergy (1790).",
+      "tag": "launch",
+      "line": "A rocket launches today: Smart Dragon 3 carrying Geely Constellation Group 07.",
+      "source": "launchlibrary",
+      "weight": 3
+    },
+    {
+      "tag": "evolution",
+      "line": "Today is the anniversary of Charles Darwin (1831).",
+      "source": "wikimedia",
+      "weight": 2
+    },
+    {
+      "tag": "moon",
+      "line": "Today is the anniversary of Apollo program (1968).",
       "source": "wikimedia",
       "weight": 2
     },
     {
       "tag": "democracy",
-      "line": "Today is the anniversary of Civil Constitution of the Clergy (1790).",
+      "line": "Today is the anniversary of Spanish transition to democracy (1978).",
       "source": "wikimedia",
       "weight": 2
     },
     {
-      "tag": "revolution",
-      "line": "Today is the anniversary of Orange Revolution (2004).",
-      "source": "wikimedia",
-      "weight": 2
-    },
-    {
-      "tag": "poetry",
-      "line": "Thomas Gray was born on this day in 1716.",
+      "tag": "election",
+      "line": "Today is the anniversary of 2009 Iranian presidential election protests (2009).",
       "source": "wikimedia",
       "weight": 2
     }
