@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-28",
-  "generated_at": "2026-12-28T20:02:01+00:00",
+  "date": "2026-12-29",
+  "generated_at": "2026-12-29T17:16:54+00:00",
   "signals": [
     {
       "tag": "winter",
@@ -16,15 +16,33 @@
     },
     {
       "tag": "launch",
-      "line": "A rocket launches today: Vega-C carrying IRIDE 1.",
+      "line": "A rocket launches this week: Falcon 9 Block 5 carrying USSF-494.",
       "source": "launchlibrary",
       "weight": 3
     },
     {
       "tag": "space",
-      "line": "A rocket launches today: Vega-C carrying IRIDE 1.",
+      "line": "A rocket launches this week: Falcon 9 Block 5 carrying USSF-494.",
       "source": "launchlibrary",
       "weight": 3
+    },
+    {
+      "tag": "law",
+      "line": "Today is the anniversary of Constitution of Ireland (1937).",
+      "source": "wikimedia",
+      "weight": 2
+    },
+    {
+      "tag": "democracy",
+      "line": "Today is the anniversary of Constitution of Ireland (1937).",
+      "source": "wikimedia",
+      "weight": 2
+    },
+    {
+      "tag": "poetry",
+      "line": "Kuvempu was born on this day in 1904.",
+      "source": "wikimedia",
+      "weight": 2
     }
   ]
 }
