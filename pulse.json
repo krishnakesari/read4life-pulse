@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-30",
-  "generated_at": "2026-12-30T20:01:46+00:00",
+  "date": "2026-12-31",
+  "generated_at": "2026-12-31T17:13:45+00:00",
   "signals": [
     {
       "tag": "winter",
@@ -16,19 +16,37 @@
     },
     {
       "tag": "explorers",
-      "line": "Today is the anniversary of Discovery Expedition (1902).",
+      "line": "Today is the anniversary of English expedition to Valdivia (1670).",
       "source": "wikimedia",
       "weight": 2
     },
     {
       "tag": "discovery",
-      "line": "Today is the anniversary of Discovery Expedition (1902).",
+      "line": "Today is the anniversary of English expedition to Valdivia (1670).",
       "source": "wikimedia",
       "weight": 2
     },
     {
-      "tag": "poetry",
-      "line": "Vincenzo da Filicaja was born on this day in 1642.",
+      "tag": "law",
+      "line": "Today is the anniversary of Persian Constitution of 1906 (1906).",
+      "source": "wikimedia",
+      "weight": 2
+    },
+    {
+      "tag": "democracy",
+      "line": "Today is the anniversary of Persian Constitution of 1906 (1906).",
+      "source": "wikimedia",
+      "weight": 2
+    },
+    {
+      "tag": "moon",
+      "line": "Today is the anniversary of Blue moon (2009).",
+      "source": "wikimedia",
+      "weight": 2
+    },
+    {
+      "tag": "health",
+      "line": "Today is the anniversary of COVID-19 vaccine (2020).",
       "source": "wikimedia",
       "weight": 2
     }
