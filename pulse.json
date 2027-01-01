@@ -1,52 +1,52 @@
 {
-  "date": "2026-12-31",
-  "generated_at": "2026-12-31T17:13:45+00:00",
+  "date": "2027-01-01",
+  "generated_at": "2027-01-01T17:26:08+00:00",
   "signals": [
     {
       "tag": "winter",
-      "line": "It's December.",
+      "line": "It's January.",
       "source": "computed",
       "weight": 1
     },
     {
-      "tag": "december",
-      "line": "It's December.",
-      "source": "computed",
-      "weight": 1
-    },
-    {
-      "tag": "explorers",
-      "line": "Today is the anniversary of English expedition to Valdivia (1670).",
+      "tag": "author:e-m-forster",
+      "line": "E. M. Forster was born on this day in 1879.",
       "source": "wikimedia",
-      "weight": 2
+      "weight": 4
     },
     {
-      "tag": "discovery",
-      "line": "Today is the anniversary of English expedition to Valdivia (1670).",
-      "source": "wikimedia",
-      "weight": 2
-    },
-    {
-      "tag": "law",
-      "line": "Today is the anniversary of Persian Constitution of 1906 (1906).",
+      "tag": "election",
+      "line": "Today is the anniversary of 1527 election in Cetin (1527).",
       "source": "wikimedia",
       "weight": 2
     },
     {
       "tag": "democracy",
-      "line": "Today is the anniversary of Persian Constitution of 1906 (1906).",
+      "line": "Today is the anniversary of 1527 election in Cetin (1527).",
       "source": "wikimedia",
       "weight": 2
     },
     {
-      "tag": "moon",
-      "line": "Today is the anniversary of Blue moon (2009).",
+      "tag": "astronomy",
+      "line": "Today is the anniversary of Ceres (dwarf planet) (1801).",
       "source": "wikimedia",
       "weight": 2
     },
     {
-      "tag": "health",
-      "line": "Today is the anniversary of COVID-19 vaccine (2020).",
+      "tag": "space",
+      "line": "Today is the anniversary of Ceres (dwarf planet) (1801).",
+      "source": "wikimedia",
+      "weight": 2
+    },
+    {
+      "tag": "law",
+      "line": "Today is the anniversary of Greek Constitution of 1822 (1822).",
+      "source": "wikimedia",
+      "weight": 2
+    },
+    {
+      "tag": "revolution",
+      "line": "Today is the anniversary of Cuban Revolution (1959).",
       "source": "wikimedia",
       "weight": 2
     }
